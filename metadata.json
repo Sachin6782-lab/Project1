@@ -1,0 +1,5 @@
+{
+  "name": "ICU Sentinel Command Center",
+  "description": "A high-fidelity biomedical ICU monitoring dashboard featuring real-time vital telemetry, NEWS2 risk scoring, and intelligent alarm prioritization for critical care management.",
+  "requestFramePermissions": []
+}
